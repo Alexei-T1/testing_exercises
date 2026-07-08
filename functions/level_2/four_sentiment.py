@@ -1,4 +1,4 @@
-
+ 
 
 def check_tweet_sentiment(text: str, good_words: set[str], bad_words: set[str]) -> str | None:
     words = [w.lower() for w in text.split()]
